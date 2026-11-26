@@ -1,0 +1,196 @@
+{
+  "reels": [
+    {
+      "id": "town1-new-kid",
+      "style": "cartoon",
+      "title": "Part 1",
+      "narration": "In this town, everybody shouts HUSS. When the baker burns the bread, HUSS! When the bus is late, HUSS! When someone drops a basketball, the whole street shouts HUSS! New kid Max moved in yesterday. He didn't know the rule. He sneezed in the middle of the road. Everybody froze. Then the whole town turned around and stared at him. Max whispered, did I do something wrong? The mayor stepped forward slowly. Nobody sneezes in this town without a HUSS. Max took a deep breath. HUSS! The crowd went wild. Max was officially one of them. Follow for part two.",
+      "scenes": [
+        {
+          "label": "THE TOWN",
+          "sky": [
+            "#7ec8ff",
+            "#d9f2ff"
+          ],
+          "ground": "#4f5560",
+          "emoji": "🏙️",
+          "shirt": "#ff6b5a"
+        },
+        {
+          "label": "BAKERY",
+          "sky": [
+            "#f6e3b4",
+            "#fff3d6"
+          ],
+          "ground": "#d9b27a",
+          "emoji": "🥖",
+          "shirt": "#ffffff"
+        },
+        {
+          "label": "BUS STOP",
+          "sky": [
+            "#7ec8ff",
+            "#d9f2ff"
+          ],
+          "ground": "#4f5560",
+          "emoji": "🚌",
+          "shirt": "#4cc3a0"
+        },
+        {
+          "label": "THE NEW KID",
+          "sky": [
+            "#7ec8ff",
+            "#d9f2ff"
+          ],
+          "ground": "#4f5560",
+          "emoji": "😮",
+          "shirt": "#5b8cff"
+        }
+      ]
+    },
+    {
+      "id": "town2-bakery-job",
+      "style": "cartoon",
+      "title": "Part 2",
+      "narration": "Part two. Max's first job was at the bakery. The baker was very serious. Rule number one, he said, never burn the bread. Rule number two, if you burn the bread, you must shout HUSS. Max nodded. Then the oven started beeping. Smoke filled the room. Max panicked and shouted, HUSS! The baker gasped. That was the loudest HUSS he had ever heard. The windows shook. Every dog in town started barking. Outside, a crowd gathered and started clapping. Max had burned forty loaves of bread, but the town loved it. The baker whispered, you're hired. Follow for part three.",
+      "scenes": [
+        {
+          "label": "BAKERY",
+          "sky": [
+            "#f6e3b4",
+            "#fff3d6"
+          ],
+          "ground": "#d9b27a",
+          "emoji": "🍞",
+          "shirt": "#ffffff"
+        },
+        {
+          "label": "RULES",
+          "sky": [
+            "#f6e3b4",
+            "#fff3d6"
+          ],
+          "ground": "#d9b27a",
+          "emoji": "📜",
+          "shirt": "#ffd23f"
+        },
+        {
+          "label": "SMOKE!",
+          "sky": [
+            "#c9ccd1",
+            "#eceef1"
+          ],
+          "ground": "#d9b27a",
+          "emoji": "🔥",
+          "shirt": "#ff6b5a"
+        },
+        {
+          "label": "HIRED",
+          "sky": [
+            "#7ec8ff",
+            "#d9f2ff"
+          ],
+          "ground": "#4f5560",
+          "emoji": "👏",
+          "shirt": "#ffffff"
+        }
+      ]
+    },
+    {
+      "id": "town3-the-big-game",
+      "style": "cartoon",
+      "title": "Part 3",
+      "narration": "Part three. The big basketball game was tonight, and the home team was losing by twenty. The coach looked at Max. Kid, you have the loudest HUSS in town. Max walked onto the court. The crowd went silent. Max took the ball, closed his eyes, and shouted HUSS! The ball flew across the court, bounced off three players, and went straight into the hoop. Nobody knew how. The scoreboard flickered. Twenty points down became twenty points up. The crowd chanted his name. Max had no idea what he did, but he was now the town hero. Follow for the final part.",
+      "scenes": [
+        {
+          "label": "GAME NIGHT",
+          "sky": [
+            "#14213d",
+            "#2b3f6b"
+          ],
+          "ground": "#c98b4f",
+          "emoji": "🏀",
+          "shirt": "#5b8cff"
+        },
+        {
+          "label": "LOSING BY 20",
+          "sky": [
+            "#14213d",
+            "#2b3f6b"
+          ],
+          "ground": "#c98b4f",
+          "emoji": "😬",
+          "shirt": "#ff6b5a"
+        },
+        {
+          "label": "HUSS!",
+          "sky": [
+            "#14213d",
+            "#2b3f6b"
+          ],
+          "ground": "#c98b4f",
+          "emoji": "💥",
+          "shirt": "#ffd23f"
+        },
+        {
+          "label": "THE HERO",
+          "sky": [
+            "#14213d",
+            "#2b3f6b"
+          ],
+          "ground": "#c98b4f",
+          "emoji": "🏆",
+          "shirt": "#4cc3a0"
+        }
+      ]
+    },
+    {
+      "id": "town4-the-showdown",
+      "style": "cartoon",
+      "title": "Part 4",
+      "narration": "Final part. The next morning, a bigger town came to challenge ours. Their mayor said, in our town, everybody shouts BOOP. Everyone laughed. Then they shouted BOOP so loudly that the clouds shook. Our mayor looked at Max. Max stepped forward, took the deepest breath of his life, and shouted HUSS! The ground trembled. The other town's hats flew off. Their mayor fell into a puddle. Silence. Then everybody cheered. Two towns, one new rule. From that day on, both towns shout HUSS, and Max never sneezed quietly again. The end. Follow for more town stories.",
+      "scenes": [
+        {
+          "label": "NEW VISITORS",
+          "sky": [
+            "#7ec8ff",
+            "#d9f2ff"
+          ],
+          "ground": "#4f5560",
+          "emoji": "🚌",
+          "shirt": "#b37bff"
+        },
+        {
+          "label": "BOOP!",
+          "sky": [
+            "#7ec8ff",
+            "#d9f2ff"
+          ],
+          "ground": "#4f5560",
+          "emoji": "📢",
+          "shirt": "#b37bff"
+        },
+        {
+          "label": "HUSS!",
+          "sky": [
+            "#7ec8ff",
+            "#d9f2ff"
+          ],
+          "ground": "#4f5560",
+          "emoji": "🌪️",
+          "shirt": "#5b8cff"
+        },
+        {
+          "label": "ONE RULE",
+          "sky": [
+            "#7ec8ff",
+            "#d9f2ff"
+          ],
+          "ground": "#4f5560",
+          "emoji": "🎉",
+          "shirt": "#ffd23f"
+        }
+      ]
+    }
+  ]
+}
